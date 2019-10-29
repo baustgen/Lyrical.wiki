@@ -27,7 +27,7 @@
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
-* index on title
+* index on `title`
 
 ## `Annotations`
 
@@ -40,8 +40,8 @@
 | `user_id`     | integer   | not null, indexed, foreign_key     |
 | `track_id`    | integer   | not null, indexed, foreign_key     |
 
-* `user_id` references User
-* `track_id` references Track
+* `user_id` references `users`
+* `track_id` references `tracks`
 
 ## `Comments`
 
@@ -53,8 +53,8 @@
 | `track_id`      | integer   | not null, indexed, foreign_key     |
 | `user_id`       | integer   | not null, indexed, foreign_key     |
 
-* `user_id` references User
-* `track_id` references Track
+* `user_id` references `users`
+* `track_id` references `tracks`
 * `annotation_id` references an optional parent Annotation
 * * comments without parent Annotations are "Song Comments"
 * index on `user_id`
@@ -68,7 +68,7 @@
 | `user_id`     | integer   | not null, indexed, foreign_key |
 | `comment_id`  | integer   | not null, indexed, foreign_key |
 
-* `user_id` references User
-* `comment_id` references Comment
+* `user_id` references `users`
+* `comment_id` references `comments`
 * index on `[:comment_id, :user_id], unique: true`
 
