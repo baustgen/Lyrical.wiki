@@ -38,5 +38,35 @@
 | `start_index` | integer   | not null                           |
 | `end_index`   | integer   | not null                           |
 | `user_id`     | integer   | not null, indexed, foreign_key     |
-| `track_id`    | string    | not null, indexed, foreign_key     |
+| `track_id`    | integer   | not null, indexed, foreign_key     |
+
+* `user_id` references User
+* `track_id` references Track
+
+## `Comments`
+
+| column name     | data type | details                            |
+|-----------------|-----------|------------------------------------|
+| `id`            | integer   | not null, primary key              |
+| `body`          | text      | not null                           |
+| `annotation_id` | integer   | indexed, foreign_key               |
+| `track_id`      | integer   | not null, indexed, foreign_key     |
+| `user_id`       | integer   | not null, indexed, foreign_key     |
+
+* `user_id` references User
+* `track_id` references Track
+* `annotation_id` references an optional parent Annotation
+* * comments without parent Annotations are "Song Comments"
+
+## `Upvotes`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `user_id`     | integer   | not null, indexed, foreign_key |
+| `comment_id`  | integer   | not null, indexed, foreign_key |
+
+* `user_id` references User
+* `comment_id` references Comment
+
 
