@@ -57,6 +57,8 @@
 * `track_id` references Track
 * `annotation_id` references an optional parent Annotation
 * * comments without parent Annotations are "Song Comments"
+* index on `user_id`
+* index on `track_id`
 
 ## `Upvotes`
 
@@ -68,5 +70,5 @@
 
 * `user_id` references User
 * `comment_id` references Comment
-
+* index on `[:comment_id, :user_id], unique: true`
 
