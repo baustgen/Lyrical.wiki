@@ -1,4 +1,4 @@
-`{
+```{
   entities: {
     users: {
       11: {
@@ -18,7 +18,6 @@
         album: "Acid Rap",
         lyrics: "Na-na-na-na-na-na-na-na-na-na, igh
                  Na-na-na-na-na-na-na-na-na-na, igh
-                 
                  Cigarettes on cigarettes, my mama think I stank
                  I got burn holes in my hoodies, all my homies think it's dank
                  I miss my cocoa butter kisses
@@ -38,7 +37,6 @@
                  You bench pressing more than me's not the issue
                  I know you're actually weaker than that
                  Let's open up and get deeper than that
-
                  Like why, why are you only vulnerable when no-one's around?
                  Your gym membership is not a crown..."
       },
@@ -53,7 +51,6 @@
                  Way up, way up
                  Way up to the moon
                  Boy it's good to know I got a bud like you
-
                  Enough, enough
                  There's no celebrities here
                  So why's the bouncer taking everything so seriously?
@@ -137,4 +134,4 @@
     login: ["Incorrect username/password combination"],
   },
   session: { currentUserId: 25 }
-}`
+}```
