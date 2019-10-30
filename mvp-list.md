@@ -9,7 +9,7 @@ Lyrical, a Genius clone, is a song lyric website that allows users to publicly u
 * Users can't use certain features without logging in (creating/editing tracks, annotations, comments, and likes)
 
 ### 3. Tracks
-* Logged in users can create chirps
+* Logged in users can create tracks
 * Users can view a list of tracks
 * Users can view single tracks
 * Logged in users can edit existing tracks
