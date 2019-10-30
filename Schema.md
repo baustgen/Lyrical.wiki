@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `Tracks`
+## `tracks`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -30,7 +30,7 @@
 
 * index on `title`
 
-## `Annotations`
+## `annotations`
 
 | column name   | data type | details                            |
 |---------------|-----------|------------------------------------|
@@ -44,7 +44,7 @@
 * `user_id` references `users`
 * `track_id` references `tracks`
 
-## `Comments`
+## `comments`
 
 | column name     | data type | details                            |
 |-----------------|-----------|------------------------------------|
@@ -61,7 +61,7 @@
 * index on `user_id`
 * index on `track_id`
 
-## `Upvotes`
+## `upvotes`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
