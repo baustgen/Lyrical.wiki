@@ -1,4 +1,4 @@
-`{
+{
   entities: {
     users: {
       11: {
@@ -18,7 +18,7 @@
         album: "Acid Rap",
         lyrics: "Na-na-na-na-na-na-na-na-na-na, igh
                  Na-na-na-na-na-na-na-na-na-na, igh
-
+                 
                  Cigarettes on cigarettes, my mama think I stank
                  I got burn holes in my hoodies, all my homies think it's dank
                  I miss my cocoa butter kisses
