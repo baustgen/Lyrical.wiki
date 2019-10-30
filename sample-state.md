@@ -113,17 +113,17 @@
       23: {
         id: 23
         userId: 1,
-        commentId: 2
+        annotationId: 2
       },
       31: {
         id: 31
         userId: 3,
-        commentId: 2
+        annotationId: 2
       },
       34: {
         id: 34
         userId: 2,
-        commentId: 3
+        annotationId: 3
       }
     }
   },
