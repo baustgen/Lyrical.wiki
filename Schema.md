@@ -24,6 +24,7 @@
 | `title`         | string    | not null, indexed         |
 | `artist`        | string    | not null                  |
 | `album`         | string    | not null                  |
+| `lyrics`        | string    | not null                  |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
