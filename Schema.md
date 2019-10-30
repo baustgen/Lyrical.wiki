@@ -43,6 +43,8 @@
 
 * `user_id` references `users`
 * `track_id` references `tracks`
+* index on `user_id`
+* index on `track_id`
 
 ## `comments`
 
