@@ -2,10 +2,11 @@
 Lyrical, a Genius clone, is a song lyric website that allows users to publicly upload tracks and annotate their lyrics. These annotations can be viewed commented on and liked by other users.
 
 ### 1. Hosting on Heroku 
+
 ### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in (creating/editing tracks, annotations, comments, and likes)
 
 ### 3. Tracks
 * Logged in users can create chirps
@@ -26,4 +27,5 @@ Lyrical, a Genius clone, is a song lyric website that allows users to publicly u
 ### 6. Upvotes
 * Logged in users can 'upvote' annotations
 * The upvote count is displayed for each annotation
+
 ### 7. Production README
