@@ -1,1 +1,1 @@
-Welcome to the Forte wiki!
+Welcome to the Lyrical wiki!
