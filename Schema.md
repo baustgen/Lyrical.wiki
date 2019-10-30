@@ -63,13 +63,13 @@
 
 ## `upvotes`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `user_id`     | integer   | not null, indexed, foreign_key |
-| `comment_id`  | integer   | not null, indexed, foreign_key |
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| `id`            | integer   | not null, primary key |
+| `user_id`       | integer   | not null, indexed, foreign_key |
+| `annotation_id` | integer   | not null, indexed, foreign_key |
 
 * `user_id` references `users`
-* `comment_id` references `comments`
+* `annotation_id` references `annotations`
 * index on `[:comment_id, :user_id], unique: true`
 
