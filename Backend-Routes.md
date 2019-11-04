@@ -18,7 +18,7 @@
 * DELETE /api/tracks/:id - remove a track
 
 ### `annotations`
-* GET `/api/annotations/:id` - returns annotation
+* GET `/api/annotations/:id` - returns annotation and a count of upvotes on that annotation
 * POST /api/annotation - creates an annotation
 * DELETE /api/annotation/:id - remove an annotation
 
@@ -28,5 +28,5 @@
 * DELETE /api/annotation/:id - remove a comment
 
 ### `upvotes`
-* `POST /api/annotations/:annotation_id/upvotes` - upvote a chirp
-* `DELETE /api/annotations/:annotation_id/likes` - remove upvote from a chirp
+* `POST /api/annotations/:annotation_id/upvotes` - upvote an annotation
+* `DELETE /api/annotations/:annotation_id/likes` - remove upvote from an annotation
