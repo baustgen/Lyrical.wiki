@@ -88,7 +88,8 @@
         endIndex: 93,
         userId: 25,
         trackId: 1,
-        upvotes: 0
+        upvotes: 0,
+        upvoted: false
       },
       11: {
         id: 11
@@ -97,7 +98,8 @@
         endIndex: 168,
         userId: 11,
         trackId: 1,
-        upvotes: 2
+        upvotes: 2,
+        upvoted: true
       },
       12: {
         id: 12
@@ -106,7 +108,8 @@
         endIndex: 49,
         userId: 11,
         trackId: 2,
-        upvotes: 1
+        upvotes: 1,
+        upvoted: true
       }
     },
     comments: {
@@ -130,23 +133,6 @@
         annotationId: 1,
         userId: 11,
         trackId: 1
-      }
-    },
-    upvotes: {
-      23: {
-        id: 23
-        userId: 25,
-        annotationId: 11
-      },
-      31: {
-        id: 31
-        userId: 11,
-        annotationId: 11
-      },
-      34: {
-        id: 34
-        userId: 25,
-        annotationId: 12
       }
     }
   },
