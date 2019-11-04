@@ -14,7 +14,7 @@
       1: {
         id: 1,
         title: "Cocoa Butter Kisses",
-        artist: "Chance the Rapper"
+        artistId: 1,
         album: "Acid Rap",
         lyrics: "Na-na-na-na-na-na-na-na-na-na, igh
                  Na-na-na-na-na-na-na-na-na-na, igh
@@ -32,7 +32,7 @@
       2: {
         id: 2,
         title: "Tough",
-        artist: "Quinn XCII"
+        artistId: 3,
         album: "From Michigan With Love",
         lyrics: "Maybe it's 'cause your mom never kissed you
                  If you ever cried, you'd wipe with muscle tissue
@@ -47,7 +47,7 @@
       3: {
         id: 3,
         title: "Bud Like You",
-        artist: "AJR"
+        artistId: 2,
         album: "The Click",
         lyrics: "Way up, way up
                  Way up to the sky
@@ -66,6 +66,19 @@
         comments: []
       }
     },
+    artists: {
+      1: {
+        id: 1,
+        name: "Chance the Rapper"
+      },
+      2: {
+        id: 2,
+        name: "AJR"
+      },
+      3: {
+        id: 3,
+        name: "Quinn XCII"
+      },
     annotations: {
       10: {
         id: 10
