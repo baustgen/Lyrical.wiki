@@ -23,8 +23,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 * `/artists/:artistId`
   * `ArtistShow`
+    * `ArtistForm`
     * `TracksIndex`
       * `TrackIndexItem`
+
+* `artists/new`
+  * `ArtistForm
 
 * `/tracks`
   * `TracksIndex`
