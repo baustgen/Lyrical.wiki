@@ -27,15 +27,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `TracksIndex`
       * `TrackIndexItem`
 
-* `artists/new`
-  * `ArtistForm
-
 * `/tracks`
   * `TracksIndex`
     * `TrackIndexItem`
-
-* `/tracks/new`
-  * `TrackForm`
 
 * `/tracks/:trackId`
   * `TrackShow`
@@ -47,6 +41,3 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `CommentIndex`
       * `CommentIndexItem`
     * `CommentForm`
-
-* `/tracks/:trackId/edit`
-  * `TrackForm`
