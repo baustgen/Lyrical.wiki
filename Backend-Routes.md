@@ -1,0 +1,32 @@
+## HTML
+* `GET /` `StaticPagesController#root`
+
+## API Endpoints
+
+### `users`
+* `POST /api/users` - sign up
+
+### `session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
+### `tracks`
+* GET /api/tracks - returns relevant tracks (filtered by data/params)
+* GET /api/tracks/:id - returns track, an array of annotation ids, and an array of comment ids
+* POST /api/tracks - creates a track
+* PATCH /api/tracks/:id - edit a track
+* DELETE /api/tracks/:id - remove a track
+
+### `annotations`
+* GET `/api/annotations/:id` - returns annotation and array of comment ids
+* POST /api/annotation - creates an annotation
+* DELETE /api/annotation/:id - remove an annotation
+
+### `comments`
+* GET `/api/comments/:id` - returns comment
+* POST /api/annotation - creates a comment
+* DELETE /api/annotation/:id - remove a comment
+
+### `upvotes`
+* `POST /api/annotations/:annotation_id/upvotes` - upvote a chirp
+* `DELETE /api/annotations/:annotation_id/likes` - remove upvote from a chirp
