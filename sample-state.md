@@ -26,8 +26,6 @@
                  I got burn holes in my hoodies, all my homies think it's dank
                  I miss my cocoa butter kisses (Kisses, kisses)
                  I miss my cocoa butter kisses...",
-        annotations: [10, 11],
-        comments: [1, 2, 3]
       },
       2: {
         id: 2,
@@ -41,8 +39,6 @@
                  Let's open up and get deeper than that
                  Like why, why are you only vulnerable when no-one's around?
                  Your gym membership is not a crown..."
-        annotations: [12],
-        comments: []
       },
       3: {
         id: 3,
@@ -62,25 +58,20 @@
                  It's cool you feel the same
                  Like why's the DJ here?
                  If he's just pressing play..."
-        annotations: [],
-        comments: []
       }
     },
     artists: {
       1: {
         id: 1,
         name: "Chance the Rapper",
-        tracks: [1]
       },
       2: {
         id: 2,
         name: "AJR",
-        tracks: [3]
       },
       3: {
         id: 3,
         name: "Quinn XCII",
-        tracks: [2]
       }
     }
     annotations: {
@@ -91,8 +82,6 @@
         endIndex: 93,
         userId: 25,
         trackId: 1,
-        upvotes: 0,
-        upvoted: false
       },
       11: {
         id: 11
@@ -101,8 +90,6 @@
         endIndex: 168,
         userId: 11,
         trackId: 1,
-        upvotes: 2,
-        upvoted: true
       },
       12: {
         id: 12
@@ -111,8 +98,6 @@
         endIndex: 49,
         userId: 11,
         trackId: 2,
-        upvotes: 1,
-        upvoted: true
       }
     },
     comments: {
@@ -137,7 +122,23 @@
         userId: 11,
         trackId: 1
       }
-    }
+    }	
+    upvotes: {	
+      23: {	
+        id: 23	
+        userId: 25,	
+        annotationId: 11	
+      },	
+      31: {	
+        id: 31	
+        userId: 11,	
+        annotationId: 11	
+      },	
+      34: {	
+        id: 34	
+        userId: 25,	
+        annotationId: 12	
+      }
   },
   ui: {
     loading: false
