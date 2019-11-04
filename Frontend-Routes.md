@@ -23,9 +23,11 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `TrackShow`
     * `CommentIndex`
       * `CommentIndexItem`
-* `/tracks/:trackId/annotations/:annotationId`
+    * `CommentForm`
+  * `AnnotationForm`
   * `AnnotationShow`
     * `CommentIndex`
       * `CommentIndexItem`
+    * `CommentForm`
 * `/tracks/:trackId/edit`
   * `TrackForm`
