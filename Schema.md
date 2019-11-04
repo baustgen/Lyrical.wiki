@@ -22,13 +22,15 @@
 |-----------------|-----------|---------------------------|
 | `id`            | integer   | not null, primary key     |
 | `title`         | string    | not null, indexed         |
-| `artist`        | string    | not null                  |
 | `album`         | string    | not null                  |
 | `lyrics`        | string    | not null                  |
+| `artist_id`     | integer   | not null, indexed         |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
+* `artist_id` references `artists`
 * index on `title`
+* index on `artist_id`
 
 ## `artists`
 
