@@ -18,7 +18,7 @@
 * DELETE /api/tracks/:id - remove a track
 
 ### `annotations`
-* GET `/api/annotations/:id` - returns annotation and array of comment ids
+* GET `/api/annotations/:id` - returns annotation
 * POST /api/annotation - creates an annotation
 * DELETE /api/annotation/:id - remove an annotation
 
