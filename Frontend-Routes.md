@@ -14,6 +14,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`
 * `/signup`
 * * `SessionForm`
+* `/artists`
+  * `ArtistsIndex`
+    * `ArtistsIndexItem`
+* `/artists/:artistId`
+  * `ArtistShow`
+    * `TracksIndex`
+      * `TrackIndexItem`
 * `/tracks`
   * `TracksIndex`
     * `TrackIndexItem`
