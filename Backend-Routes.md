@@ -25,14 +25,14 @@
 
 ### `annotations`
 * `GET /api/annotations/:id` - returns annotation and a count of upvotes on that annotation
-* `POST /api/annotation` - creates an annotation
-* `DELETE /api/annotation/:id` - remove an annotation
+* `POST /api/annotations` - creates an annotation
+* `DELETE /api/annotations/:id` - remove an annotation
 
 ### `comments`
 * `GET /api/comments/:id` - returns comment
-* `POST /api/annotation` - creates a comment
-* `DELETE /api/annotation/:id` - remove a comment
+* `POST /api/comments` - creates a comment
+* `DELETE /api/comments/:id` - remove a comment
 
 ### `upvotes`
 * `POST /api/annotations/:annotation_id/upvotes` - upvote an annotation
-* `DELETE /api/annotations/:annotation_id/likes` - remove upvote from an annotation
+* `DELETE /api/annotations/:annotation_id/upvotes` - remove upvote from an annotation
