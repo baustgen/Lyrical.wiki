@@ -78,7 +78,8 @@
       3: {
         id: 3,
         name: "Quinn XCII"
-      },
+      }
+    }
     annotations: {
       10: {
         id: 10
