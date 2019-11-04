@@ -69,15 +69,18 @@
     artists: {
       1: {
         id: 1,
-        name: "Chance the Rapper"
+        name: "Chance the Rapper",
+        tracks: [1]
       },
       2: {
         id: 2,
-        name: "AJR"
+        name: "AJR",
+        tracks: [3]
       },
       3: {
         id: 3,
-        name: "Quinn XCII"
+        name: "Quinn XCII",
+        tracks: [2]
       }
     }
     annotations: {
