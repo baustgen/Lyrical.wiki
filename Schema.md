@@ -24,7 +24,7 @@
 | `title`         | string    | not null, indexed         |
 | `album`         | string    | not null                  |
 | `lyrics`        | string    | not null                  |
-| `artist_id`     | integer   | not null, indexed         |
+| `artist_id`     | integer   | not null, indexed, foreign key |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
@@ -37,11 +37,11 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`            | integer   | not null, primary key     |
-| `name`          | string    | not null, indexed         |
+| `name`          | string    | not null, indexed, unique |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
-* index on `name`
+* index on `name, unique: true`
 
 
 ## `annotations`
