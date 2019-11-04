@@ -25,7 +25,9 @@
                  Cigarettes on cigarettes, my mama think I stank
                  I got burn holes in my hoodies, all my homies think it's dank
                  I miss my cocoa butter kisses (Kisses, kisses)
-                 I miss my cocoa butter kisses..."
+                 I miss my cocoa butter kisses...",
+        annotations: [10, 11],
+        comments: [1, 2, 3]
       },
       2: {
         id: 2,
@@ -39,6 +41,8 @@
                  Let's open up and get deeper than that
                  Like why, why are you only vulnerable when no-one's around?
                  Your gym membership is not a crown..."
+        annotations: [12],
+        comments: []
       },
       3: {
         id: 3,
@@ -58,6 +62,8 @@
                  It's cool you feel the same
                  Like why's the DJ here?
                  If he's just pressing play..."
+        annotations: [],
+        comments: []
       }
     },
     annotations: {
@@ -67,7 +73,8 @@
         startIndex: 47,
         endIndex: 93,
         userId: 1,
-        trackId: 1
+        trackId: 1,
+        upvotes: 0
       },
       11: {
         id: 11
@@ -75,7 +82,8 @@
         startIndex: 136,
         endIndex: 168,
         userId: 3,
-        trackId: 1
+        trackId: 1,
+        upvotes: 2
       },
       12: {
         id: 12
@@ -83,7 +91,8 @@
         startIndex: 26,
         endIndex: 49,
         userId: 2,
-        trackId: 2
+        trackId: 2,
+        upvotes: 1
       }
     },
     comments: {
@@ -113,17 +122,17 @@
       23: {
         id: 23
         userId: 1,
-        annotationId: 2
+        annotationId: 11
       },
       31: {
         id: 31
         userId: 3,
-        annotationId: 2
+        annotationId: 11
       },
       34: {
         id: 34
         userId: 2,
-        annotationId: 3
+        annotationId: 12
       }
     }
   },
