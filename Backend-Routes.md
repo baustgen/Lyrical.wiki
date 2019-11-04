@@ -17,6 +17,12 @@
 * PATCH /api/tracks/:id - edit a track
 * DELETE /api/tracks/:id - remove a track
 
+### `artists`
+* GET /api/artists - returns relevant artists (filtered by data/params)
+* GET /api/artists/:id - returns artist and an array of track ids
+* POST /api/tracks - creates an artist
+* PATCH /api/tracks/:id - edit an artist
+
 ### `annotations`
 * GET `/api/annotations/:id` - returns annotation and a count of upvotes on that annotation
 * POST /api/annotation - creates an annotation
