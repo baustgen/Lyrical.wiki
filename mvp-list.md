@@ -1,5 +1,5 @@
 # MVP List
-Lyrical, a Genius clone, is a song lyric website that allows users to publicly upload tracks and annotate their lyrics. These annotations can be viewed commented on and liked by other users.
+Lyrical, a Genius clone, is a song lyric website that allows users to publicly upload tracks and annotate their lyrics. These annotations can be viewed, commented on, and liked by other users.
 
 ### 1. Hosting on Heroku (11/04/2019)
 
