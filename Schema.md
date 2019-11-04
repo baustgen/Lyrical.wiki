@@ -85,5 +85,5 @@
 
 * `user_id` references `users`
 * `annotation_id` references `annotations`
-* index on `[:comment_id, :user_id], unique: true`
+* index on `[:annotation_id, :user_id], unique: true`
 
