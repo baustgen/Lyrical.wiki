@@ -144,7 +144,7 @@
     loading: false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
   },
   session: { currentUserId: 25 }
 }
