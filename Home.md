@@ -2,7 +2,7 @@ Welcome to the Lyrical wiki!
 
 # Lyrical Design Documents
 
-[Lyrical Live](#)
+[Lyrical Live](https://get-lyrical.herokuapp.com/#/)
 
 * [MVP list](https://github.com/baustgen/Lyrical/wiki/mvp-list)
 * [Schema](https://github.com/baustgen/Lyrical/wiki/schema)
