@@ -36,7 +36,7 @@
 |-----------------|-----------|---------------------------|
 | `id`            | integer   | not null, primary key     |
 | `name`          | string    | not null, indexed, unique |
-| `bio`           | text      | not null, indexed         |
+| `bio`           | text      | not null                  |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
