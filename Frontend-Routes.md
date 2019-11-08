@@ -26,9 +26,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 * `/artists/:artistId`
   * `ArtistShowContainer`
-  * `ArtistShow`
-    * `TracksIndex`
-      * `TrackIndexItem`
+    * `ArtistShow`
+      * `TracksIndex`
+        * `TrackIndexItem`
 
 * `/tracks`
   * `TracksIndex`
