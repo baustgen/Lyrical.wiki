@@ -20,7 +20,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `SessionForm`
 
 * `/artists`
-  *`ArtistsIndexContainer`
+  * `ArtistsIndexContainer`
     * `ArtistsIndex`
       * `ArtistsIndexItem`
 
