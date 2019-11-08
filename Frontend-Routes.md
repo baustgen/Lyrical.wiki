@@ -16,16 +16,16 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `SessionForm`
 
 * `/signup`
-  * `SessionFromContainer`
+  * `SessionFormContainer`
     * `SessionForm`
 
 * `/artists`
-  * `ArtistsIndex`
-    * `ArtistsIndexItem`
+  *`ArtistsIndexContainer`
+    * `ArtistsIndex`
+      * `ArtistsIndexItem`
 
 * `/artists/:artistId`
   * `ArtistShow`
-    * `ArtistForm`
     * `TracksIndex`
       * `TrackIndexItem`
 
@@ -34,10 +34,11 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `TrackIndexItem`
 
 * `/tracks/:trackId`
-  * `TrackShow`
-    * `CommentIndex`
-      * `CommentIndexItem`
-    * `CommentForm`
+  * `TracksShowContainer`
+    * `TrackShow`
+      * `CommentIndex`
+        * `CommentIndexItem`
+      * `CommentForm`
   * `AnnotationForm`
   * `AnnotationShow`
     * `CommentIndex`
