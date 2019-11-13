@@ -145,6 +145,7 @@
   },
   errors: {
     session: ["Incorrect username/password combination"],
+    annotation: [],
   },
   session: { currentUserId: 25 }
 }
