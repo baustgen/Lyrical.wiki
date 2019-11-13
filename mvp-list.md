@@ -6,7 +6,7 @@ Lyrical, a Genius clone, is a song lyric website that allows users to publicly a
 ### 2. New account creation, login, and guest/demo login (11/05/2019, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating/editing tracks, annotations, comments, and likes)
+* Users can't use certain features without logging in (creating/editing annotations, comments, and likes)
 
 ### 3. Tracks (11/07/2019, 2 days)
 * Users can view a list of tracks
