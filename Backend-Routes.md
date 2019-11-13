@@ -20,11 +20,12 @@
 
 ### `annotations`
 * `POST /api/annotations` - creates an annotation
+* `PATCH /api/annotations/:id` - updates an annotation
 * `DELETE /api/annotations/:id` - remove an annotation
 
 ### `comments`
 * `POST /api/comments` - creates a comment
-* `PATCH /api/comments` - creates a comment
+* `PATCH /api/comments` - updates a comment
 * `DELETE /api/comments/:id` - remove a comment
 
 ### `upvotes`
