@@ -53,6 +53,8 @@
 | `end_index`   | integer   | not null                           |
 | `user_id`     | integer   | not null, indexed, foreign_key     |
 | `track_id`    | integer   | not null, indexed, foreign_key     |
+| `created_at`  | datetime  | not null                           |
+| `updated_at`  | datetime  | not null                           |
 
 * `user_id` references `users`
 * `track_id` references `tracks`
@@ -68,6 +70,8 @@
 | `annotation_id` | integer   | indexed, foreign_key               |
 | `track_id`      | integer   | not null, indexed, foreign_key     |
 | `user_id`       | integer   | not null, indexed, foreign_key     |
+| `created_at`    | datetime  | not null                           |
+| `updated_at`    | datetime  | not null                           |
 
 * `user_id` references `users`
 * `track_id` references `tracks`
@@ -83,6 +87,8 @@
 | `id`            | integer   | not null, primary key |
 | `user_id`       | integer   | not null, indexed, foreign_key |
 | `annotation_id` | integer   | not null, indexed, foreign_key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 * `user_id` references `users`
 * `annotation_id` references `annotations`
